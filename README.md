@@ -32,6 +32,8 @@ Ces deux modèles présentent les fractions moyennes les plus faibles parmi les 
 ## Facteurs associés à la gravité des accidents
 
 ### Conditions météorologiques
+![Conditions météorologiques — petits avions](images/meteo_petits.png)
+![Conditions météorologiques — grands avions](images/meteo_grands.png)
 
 Dans les accidents enregistrés, les deux indicateurs de gravité sont plus élevés en conditions météorologiques de vol aux instruments (IMC) qu’en conditions météorologiques de vol à vue (VMC).
 
@@ -43,6 +45,8 @@ Dans les accidents enregistrés, les deux indicateurs de gravité sont plus éle
 L’écart entre IMC et VMC est plus marqué chez les petits avions pour les deux indicateurs. Chez les grands avions, le taux de destruction en IMC repose sur 24 événements renseignés. La comparaison décrit une association observée dans les accidents enregistrés.
 
 ### Type de moteur
+![Type de moteur — petits avions](images/moteur_petits.png)
+![Type de moteur — grands avions](images/moteur_grands.png)
 
 | Groupe | Indicateur | Valeur la plus faible | Valeur la plus élevée |
 |---|---|---|---|
